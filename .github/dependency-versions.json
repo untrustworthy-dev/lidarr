@@ -1,0 +1,7 @@
+{
+  "lidarr": {
+    "version": "3.2.1.5196",
+    "url": "https://github.com/Lidarr/Lidarr/releases/download/v3.2.1.5196/Lidarr.develop.3.2.1.5196.linux-core-x64.tar.gz",
+    "sha256": "009ce48af3faab34578dd1fcd3945cae7db42f5449c7999e2ffd20d60a22ec06"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    {
+      "name": "lidarr",
+      "repo": "Lidarr/Lidarr",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+\\.\\d+$",
+      "stripPattern": "^v",
+      "versioning": { "scheme": "numeric", "parts": 4 },
+      "includePrereleases": true,
+      "assetPattern": "^Lidarr\\.[a-z]+\\.\\d+\\.\\d+\\.\\d+\\.\\d+\\.linux-core-x64\\.tar\\.gz$"
+    }
+  ]
+}
